@@ -62,4 +62,4 @@ If you are seeding with a string and require an exact match with results from an
 - 1: The hashing scheme as of v1.3.0.
 - 0: The hashing scheme as of v1.2.0. For backwards compatibility only.
 	- **Warning:** Version 0 has a potential bias towards low values for the first 4 numbers.
-	- To resolve this, use version 1 or higher, or call __rand__ up to 4 times. Source: [\#2](https://github.com/dicksonlaw583/GMXorWow/issues/2)
+	- To resolve this, use version 1 or higher, or call `__rand__` up to 4 times. Source: [\#2](https://github.com/dicksonlaw583/GMXorWow/issues/2)
